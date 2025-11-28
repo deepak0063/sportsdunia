@@ -1,0 +1,15 @@
+[
+  { "playerId": 101, "action": "50_RUNS_MILESTONE" },
+  { "playerId": 101, "action": "HIT_FOUR" },
+  { "playerId": 101, "action": "HIT_SIX" },
+  { "playerId": 102, "action": "TAKE_WICKET" },
+  { "playerId": 102, "action": "TAKE_WICKET" },
+  { "playerId": 103, "action": "HIT_SIX" },
+  { "playerId": 103, "action": "HIT_SIX" },
+  { "playerId": 103, "action": "HIT_FOUR" },
+  { "playerId": 104, "action": "TAKE_WICKET" },
+  { "playerId": 104, "action": "HIT_FOUR" },
+  { "playerId": 105, "action": "50_RUNS_MILESTONE" },
+  { "playerId": 105, "action": "HIT_SIX" },
+  { "playerId": 105, "action": "HIT_FOUR" }
+]
